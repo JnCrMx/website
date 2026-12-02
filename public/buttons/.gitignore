@@ -1,4 +1,10 @@
 *
+!.gitignore
+
+# my buttons
 !jcm.png
 !jcm.*.png
-!.gitignore
+
+# local buttons
+!micolium.png
+!micolium.gif
