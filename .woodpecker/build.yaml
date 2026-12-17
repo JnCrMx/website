@@ -18,6 +18,7 @@ steps:
     image: ubuntu:rolling
     pull: true
     commands:
+      - '[ -n "$APT_PROXY_CONFIG" ] && printf "%s\n" "$APT_PROXY_CONFIG" > /etc/apt/apt.conf.d/01proxy'
       - apt-get update
       - >-
         DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends
@@ -34,6 +35,9 @@ steps:
       - cmake --build build --parallel=2 2>&1 | tee build/cmake-build.log
       - cp -L -r public build/public # this will dereference symlinks
       - wasm-strip build/public/website.wasm
+    environment:
+      APT_PROXY_CONFIG:
+        from_secret: apt_proxy_config
   upload-website:
     image: appleboy/drone-scp
     settings:
