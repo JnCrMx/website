@@ -22,7 +22,7 @@ set(CMAKE_CXX_FLAGS_MINSIZEREL "-Oz")
 include(FetchContent)
 
 FetchContent_Declare(webpp
-    GIT_REPOSITORY https://git.jcm.re/jcm/webpp.git
+    GIT_REPOSITORY https://github.com/JnCrMx/webpp.git
     GIT_TAG main
 )
 FetchContent_Declare(webxx
