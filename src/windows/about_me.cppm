@@ -53,6 +53,7 @@ namespace windows {
                 ul{
                     li{"E-Mail: ", a{{_href{"mailto:jcm@jcm.re"}, _target{"_blank"}}, "jcm@jcm.re"}},
                     li{"DM on Fedi: ", a{{_href{"https://wafrn.jcm.re/blog/jcm"}, _target{"_blank"}}, "@jcm@wafrn.jcm.re"}},
+                    li{a{{_href{"https://wafrn.jcm.re/blog/jcm/ask"}, _target{"_blank"}}, "Ask me anonymous questions!"}},
                     li{"Matrix: ", a{{_href{"https://matrix.to/#/@jcm:jcm.re"}, _target{"_blank"}}, "@jcm:jcm.re"}},
                 }
             },
