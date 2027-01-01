@@ -30,11 +30,12 @@ namespace windows {
                     std::string pubDate = item->FirstChildElement("pubDate")->GetText();
                     std::string description = item->FirstChildElement("description")->GetText();
                     std::string content = item->FirstChildElement("content:encoded")->GetText();
+
                     using namespace Webxx;
                     auto element = webpp::create_element_from_html(render(dv{
                         h2{{_class{"blog-title"}}, a{{_href{link}, _target{"_blank"}}, title}},
                         dv{i{pubDate}},
-                        details{summary{description}, content},
+                        details{{_class{"blog-content"}}, summary{description}, content},
                         hr{},
                     }));
                     webpp::get_element_by_id("blog_container")->append_child(*element);

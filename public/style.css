@@ -311,6 +311,12 @@ ul.licenses {
     margin-top: 0.25em;
     margin-bottom: 0.25em;
 }
+.blog-content .dt-published {
+    display: none;
+}
+.blog-content .p-summary {
+    display: none;
+}
 
 #main.phone .desktop_only {
     display: none;
