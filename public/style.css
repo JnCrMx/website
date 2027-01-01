@@ -66,6 +66,16 @@ button:hover {
     background-color: #DDD;
 }
 
+details {
+    margin: 5px;
+}
+details summary {
+    border-radius: 9px;
+    padding: 5px;
+    border: 1px solid #444;
+    background-color: #EEE;
+}
+
 ul.licenses {
     margin-top: 0;
     margin-bottom: 0;
@@ -326,15 +336,6 @@ ul.licenses {
     position: fixed;
     height: calc(100% - 4em);
     max-height: calc(100% - 4em);
-}
-#main.phone details {
-    margin: 5px;
-}
-#main.phone details summary {
-    border-radius: 9px;
-    padding: 5px;
-    border: 1px solid #444;
-    background-color: #EEE;
 }
 
 #main.phone #navigation_bar {
